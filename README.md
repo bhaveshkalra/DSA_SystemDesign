@@ -69,12 +69,17 @@ Suggestions, improvements and discussions are welcome. Feel free to open an issu
 
 ## ⚖️ Copyright & Disclaimer
 
-This repository is maintained for educational and non-commercial purposes.
+Copyright © 2026 Bhavesh Kalra — Original contributions.
 
-Third-party resources belong to their respective copyright owners. No ownership over third-party materials is claimed.
+This repository is maintained for educational, non-commercial, and interview preparation purposes.
 
-Please refer to the [Resources README](./Resources/README.md) for additional attribution and copyright information.
+- Original source code, implementations and personal notes belong to their respective contributors.
+- Third-party resources, PDFs, illustrations and reference materials remain the intellectual property of their respective copyright owners.
+- No ownership or copyright over third-party materials is claimed.
+- Any license associated with this repository applies only to original contributions and does not extend to third-party materials.
 
+For additional credits, references and attribution, please refer to the [Resources README](./Resources/README.md).
+If you are a copyright owner and have concerns regarding any material, please raise an issue in this repository for review and appropriate action.
 ---
 
 ⭐ If you find this repository helpful, consider giving it a star.
